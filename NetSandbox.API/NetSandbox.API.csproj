@@ -1,0 +1,39 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+    <PropertyGroup>
+        <TargetFramework>net8.0</TargetFramework>
+        <Nullable>enable</Nullable>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <DockerDefaultTargetOS>Linux</DockerDefaultTargetOS>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <!-- MediatR -->
+        <PackageReference Include="MediatR" Version="14.1.0" />
+        <PackageReference Include="MediatR.Extensions.Microsoft.DependencyInjection" Version="11.1.0" />
+        <PackageReference Include="MediatR.OpenTelemetry" Version="1.1.6" />
+        <PackageReference Include="Npgsql.OpenTelemetry" Version="8.0.3" />
+
+        <PackageReference Include="OpenTelemetry" Version="1.15.0" />
+        <PackageReference Include="OpenTelemetry.Api" Version="1.15.0" />
+        <PackageReference Include="OpenTelemetry.Extensions.Hosting" Version="1.15.0" />
+        <PackageReference Include="OpenTelemetry.Exporter.OpenTelemetryProtocol" Version="1.15.0" />
+        <PackageReference Include="OpenTelemetry.Instrumentation.AspNetCore" Version="1.15.0" />
+        <PackageReference Include="OpenTelemetry.Instrumentation.Http" Version="1.15.0" />
+        <PackageReference Include="OpenTelemetry.Instrumentation.Runtime" Version="1.15.0" />
+        <PackageReference Include="OpenTelemetry.Instrumentation.SqlClient" Version="1.15.1" />
+
+        <!-- Captura automática de SQL -->
+        <PackageReference Include="OpenTelemetry.Instrumentation.SqlClient" Version="1.15.1" />
+
+        <!-- Cliente SQL (compatível com OTEL) -->
+        <PackageReference Include="System.Data.SqlClient" Version="4.8.6" />
+
+        <!-- Npgsql (Postgres) opcional -->
+        <PackageReference Include="Npgsql" Version="8.0.3" />
+
+        <!-- Swagger -->
+        <PackageReference Include="Swashbuckle.AspNetCore" Version="6.6.2" />
+    </ItemGroup>
+
+</Project>
